@@ -1,11 +1,9 @@
-# Drive Downloader — bản phát hành
+# Drive Downloader — macOS beta releases
 
-Kho này chỉ chứa thông tin phát hành và đường dẫn bộ cài. Mã nguồn được quản lý riêng.
+**Tiếng Việt:** Tải bản Mac trong mục Releases, giải nén, chuyển ứng dụng vào Applications rồi mở. Lần đầu cần Internet. Chọn ngôn ngữ ở góc trên của ứng dụng.
 
-Bản thử V47 dành cho macOS 13 trở lên trên máy Apple Silicon. Mở mục Releases để tải ZIP.
-Bản thử chưa có chữ ký Developer ID và chưa được Apple notarize. Cần có Internet ở lần
-khởi động đầu nếu thành phần trình duyệt chưa được cài.
+**English:** Download the Mac version from Releases, unzip it, move the app to Applications, and open it. First-time setup needs an internet connection. Choose your language in the app's top bar.
 
-Ứng dụng không tự cài phiên bản mới; người dùng chủ động chọn **Cập nhật**. Dừng
-công việc đang chạy trước khi cập nhật. Nhật ký và cài đặt được lưu ở vùng dữ liệu
-riêng trên máy. Cần kiểm tra bản thử trước khi dùng với dữ liệu quan trọng.
+**Español:** Descarga la versión para Mac desde Releases, descomprímela, muévela a Aplicaciones y ábrela. Necesitas conexión a Internet para la primera configuración. Elige el idioma en la barra superior de la aplicación.
+
+The macOS beta supports Apple Silicon and requires macOS 13 or newer. It is not signed with an Apple Developer ID or notarized. Some older logs, detailed diagnostics and the linked NotebookLM guide may remain in their original language. The app installs updates only when requested by the user. Keep cookies and session files private.

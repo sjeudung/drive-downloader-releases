@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Drive Downloader</title><item><title>Drive Downloader V47</title><sparkle:version>47</sparkle:version><sparkle:shortVersionString>47.0.0</sparkle:shortVersionString><enclosure url="https://github.com/sjeudung/drive-downloader-releases/releases/download/v47/DriveDownloader_V47_MACOS_ARM64.zip" sparkle:edSignature="2hWAVnSnM2mST4n15ZtQZdzntDrfze+d77WpJJndMLpRY6ECx1/SSsqH8mp2KuA0TlcBHmWBuFbRKt7R2f9+AQ==" length="226310412" type="application/octet-stream"></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: Ytg+P7nb5KJ6324GISvpIFQH+eSgUr8SxeTxHF2XGo4WdLuWvePlafatFR9v7WJad6gfaM39JefRy0d7U8BnAg==
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Drive Downloader</title><item><title>Drive Downloader V48</title><sparkle:version>48</sparkle:version><sparkle:shortVersionString>48.0.0</sparkle:shortVersionString><enclosure url="https://github.com/sjeudung/drive-downloader-releases/releases/download/v48/DriveDownloader_V48_MACOS_ARM64.zip" sparkle:edSignature="Ww+8SPmJYwH8mEinjYkXXJsTyarSJNsgw653zt3Nos9V8JcCIdvmEQrwkw9vnL7LVcWjWoW9EFg9Ghsn7gIBDw==" length="226376409" type="application/octet-stream"></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: 1yXbe6+6RV3s7831aSfM2HXXSsTX79WsOvWxoyEjpZAdxim3WXsluCHn1SXlM9L+rCYlQ5DbxLMmOXiQcoPNBg==
 length: 885
 -->
