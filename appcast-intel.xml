@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Drive Downloader</title><item><title>Drive Downloader V79</title><sparkle:version>79</sparkle:version><sparkle:shortVersionString>79.0.0</sparkle:shortVersionString><enclosure url="https://github.com/sjeudung/drive-downloader-releases/releases/download/v79/DriveDownloader_V79_MACOS_X64.zip" sparkle:edSignature="v2HyT8+ArO39gzv2/lo06tVzNAamceQqsVLwSuOax9m0cql8VMo0pS/v6l/HApyoZnWbXuWm6NdpOeNRwzQnCA==" length="438892639" type="application/octet-stream"></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: SSez0eJJg3cbRmAXanieXw55PgGRF89Kz1Dfc4izVAhp73YtezDEi1LPAkACE1XSYKwJ+8TD6rmH3XhUv/AxBg==
+length: 883
+-->
